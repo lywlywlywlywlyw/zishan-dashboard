@@ -1,0 +1,18 @@
+{
+  "browser": "156.0.8078.4",
+  "url": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "1080p",
+      "charts": 7,
+      "external": 0,
+      "errors": []
+    },
+    {
+      "name": "2k",
+      "charts": 7,
+      "external": 0,
+      "errors": []
+    }
+  ]
+}

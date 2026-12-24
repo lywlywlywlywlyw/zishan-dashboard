@@ -1,0 +1,12 @@
+# 依赖与构建产物
+node_modules/
+dist/
+coverage/
+
+# 本地环境
+*.local
+.env
+
+# 系统文件
+Thumbs.db
+.DS_Store
